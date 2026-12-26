@@ -7,7 +7,7 @@ Share any Sanity document to [SupaBird](https://supabird.io), your social media 
 - Pick the networks (X, LinkedIn, Threads, Bluesky) and, if your account has several social sets, the set.
 - The SupaBird tool shows the connected account, your scheduled posts and your drafts.
 
-Works with Sanity Studio v6 and v7. A SupaBird Pro plan or trial is needed for API access.
+Works with Sanity Studio v6 and v7. SupaBird is a paid app with a free trial; there is no free plan.
 
 ## Install
 

@@ -1,6 +1,6 @@
 {
   "name": "sanity-plugin-supabird",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Sanity Studio plugin: share any document to SupaBird as a draft or a scheduled post on X, LinkedIn, Threads and Bluesky.",
   "keywords": [
     "sanity",
